@@ -1,0 +1,66 @@
+[90m= [39m[
+    {#7036
+      +"[1mTables_in_smart_ai_library[22m": "[32mai_analyses[39m",
+    },
+    {#7034
+      +"[1mTables_in_smart_ai_library[22m": "[32mai_metadata[39m",
+    },
+    {#7033
+      +"[1mTables_in_smart_ai_library[22m": "[32mauthor_user[39m",
+    },
+    {#7038
+      +"[1mTables_in_smart_ai_library[22m": "[32mauthors[39m",
+    },
+    {#7021
+      +"[1mTables_in_smart_ai_library[22m": "[32mbooks[39m",
+    },
+    {#7039
+      +"[1mTables_in_smart_ai_library[22m": "[32mcache[39m",
+    },
+    {#7040
+      +"[1mTables_in_smart_ai_library[22m": "[32mcache_locks[39m",
+    },
+    {#7041
+      +"[1mTables_in_smart_ai_library[22m": "[32mcategories[39m",
+    },
+    {#7042
+      +"[1mTables_in_smart_ai_library[22m": "[32mcategory_user[39m",
+    },
+    {#7043
+      +"[1mTables_in_smart_ai_library[22m": "[32mchapters[39m",
+    },
+    {#7044
+      +"[1mTables_in_smart_ai_library[22m": "[32mfailed_jobs[39m",
+    },
+    {#7045
+      +"[1mTables_in_smart_ai_library[22m": "[32mjob_batches[39m",
+    },
+    {#7046
+      +"[1mTables_in_smart_ai_library[22m": "[32mjobs[39m",
+    },
+    {#7047
+      +"[1mTables_in_smart_ai_library[22m": "[32mmigrations[39m",
+    },
+    {#7048
+      +"[1mTables_in_smart_ai_library[22m": "[32mpassword_reset_tokens[39m",
+    },
+    {#7049
+      +"[1mTables_in_smart_ai_library[22m": "[32mpersonal_access_tokens[39m",
+    },
+    {#7050
+      +"[1mTables_in_smart_ai_library[22m": "[32mpersonal_shelves[39m",
+    },
+    {#7051
+      +"[1mTables_in_smart_ai_library[22m": "[32mreviews[39m",
+    },
+    {#7052
+      +"[1mTables_in_smart_ai_library[22m": "[32msearch_histories[39m",
+    },
+    {#7053
+      +"[1mTables_in_smart_ai_library[22m": "[32msessions[39m",
+    },
+    {#7054
+      +"[1mTables_in_smart_ai_library[22m": "[32musers[39m",
+    },
+  ]
+
