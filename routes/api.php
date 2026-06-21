@@ -79,7 +79,7 @@ Route::middleware('auth:sanctum')->group(function () {
         $messages[] = ['role' => 'user', 'content' => $message];
 
         $response = \Illuminate\Support\Facades\Http::withHeaders([
-            'Authorization' => 'Bearer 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',
+            'Authorization' => 'Bearer ' . env('OPENROUTER_API_KEY'),
             'Content-Type'  => 'application/json',
             'HTTP-Referer'  => 'https://learnova.app',
         ])->post('https://openrouter.ai/api/v1/chat/completions', [
