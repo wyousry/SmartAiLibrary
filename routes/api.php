@@ -12,6 +12,7 @@ use App\Http\Controllers\Api\HomeController;
 use App\Http\Controllers\Api\NewPasswordController;
 use App\Http\Controllers\Api\OnboardingController;
 use App\Http\Controllers\Api\SearchController;
+use App\Http\Controllers\Api\BookController;
 
 Route::post('/register', [AuthController::class, 'register']);
 Route::post('/login', [AuthController::class, 'login']);
@@ -22,8 +23,7 @@ Route::get('/auth/{provider}/redirect', [AuthController::class, 'socialRedirect'
 Route::get('/auth/{provider}/callback', [AuthController::class, 'socialCallback']);
 
 Route::middleware('auth:sanctum')->group(function () {
-    Route::get('/home', [HomeController::class, 'index']);
-    Route::get('/discover', [DiscoveryController::class, 'index']);
+     Route::get('/discover', [DiscoveryController::class, 'index']);
     Route::get('/search', [DiscoveryController::class, 'search']);
     Route::get('/search/initial', [SearchController::class, 'getInitialData']);
     Route::get('/search/global', [SearchController::class, 'globalSearch']);
@@ -36,6 +36,10 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::post('/topics/save', [OnboardingController::class, 'saveTopics']);
     Route::get('/discover/trending-20', [DiscoveryController::class, 'topTrendingList']);
     Route::get('/discover/free-20', [DiscoveryController::class, 'topFreeList']);
+
+    Route::get('/discover/category/{categoryId}', [DiscoveryController::class, 'booksByCategory']);
+
+    
     Route::get('/authors', [AuthorController::class, 'index']);
     Route::get('/authors/{id}/similar', [AuthorController::class, 'similar']);
     Route::get('/authors/{id}/profile', [AuthorProfileController::class, 'show']);
@@ -46,6 +50,7 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::post('/books/{id}/block', [BookActionController::class, 'blockBook']);
     Route::post('/books/{id}/listen', [BookActionController::class, 'logListen']);
     Route::get('/books/{id}/share', [BookActionController::class, 'shareBook']);
+
 
     // Chatbot
     Route::post('/chatbot/message', function (Request $request) {
@@ -130,4 +135,10 @@ Route::middleware('auth:sanctum')->group(function () {
             ->delete();
         return response()->json(['message' => 'Deleted successfully']);
     });
+
+    Route::get('/authors/{id}/profile', [AuthorProfileController::class, 'show']);
+
+    Route::get('/home', [HomeController::class, 'index']);
+    Route::delete('/books/{id}/history', [BookActionController::class, 'removeFromHistory']);
+ Route::get('/books', [BookController::class, 'index']);
 });
